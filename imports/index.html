@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>IoT Smart Drainage Monitoring</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+</head>
+
+<body>
+
+<header>
+<h2>IoT Smart Drainage Monitoring System</h2>
+<a href="login.html" class="loginBtn">Admin Login</a>
+</header>
+
+<section class="stats">
+<div class="card"><h3>Total Drainage</h3><p id="totalDevices">0</p></div>
+<div class="card"><h3>Flood Alerts</h3><p id="floodAlerts">0</p></div>
+<div class="card"><h3>Maintenance</h3><p id="maintenanceAlerts">0</p></div>
+</section>
+
+<div id="map"></div>
+
+<section class="weather">
+<h3>Weather</h3>
+<div id="weatherData"></div>
+</section>
+
+<section class="alerts">
+<h3>Recent Alerts</h3>
+<ul id="alertList"></ul>
+</section>
+
+<script src="js/map.js"></script>
+<script src="js/weather.js"></script>
+
+</body>
+</html>

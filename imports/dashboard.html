@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Admin Dashboard</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+<header>
+<h2>Admin Dashboard</h2>
+<a href="../index.html">Public View</a>
+</header>
+
+<div style="padding:20px">
+
+<h3>Add Drainage Location</h3>
+
+<form method="POST" action="save_drainage.php">
+
+<input name="drainage_id" placeholder="Drainage ID" required>
+<input name="name" placeholder="Location Name" required>
+<input name="lat" placeholder="Latitude" required>
+<input name="lng" placeholder="Longitude" required>
+<input name="desc" placeholder="Description">
+
+<button type="submit">Add Drainage</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
